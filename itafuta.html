@@ -1,0 +1,191 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iTafuta — Africa's First Search Engine | Mihir Nuckchady</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .itafuta-hero {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      padding: clamp(3rem, 7vw, 5.5rem) clamp(1.5rem, 5vw, 4rem);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      background: linear-gradient(135deg, rgba(2, 8, 23, 0.92) 0%, rgba(15, 23, 42, 0.85) 60%, rgba(180, 83, 9, 0.25) 100%),
+                  url('https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      text-align: center;
+    }
+    .itafuta-search-mock {
+      max-width: 640px;
+      margin: 2rem auto 0;
+      display: flex;
+      gap: 0.6rem;
+      padding: 0.5rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(14px);
+    }
+    .itafuta-search-mock input {
+      flex: 1;
+      border: none;
+      background: transparent;
+      color: var(--text);
+      padding: 0.7rem 1.2rem;
+      font-size: 1rem;
+    }
+    .itafuta-search-mock input:focus {
+      outline: none;
+    }
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1.2rem;
+      margin-top: 2.5rem;
+    }
+    .stat-card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.5rem;
+      text-align: center;
+    }
+    .stat-num {
+      font-size: 2rem;
+      font-weight: 800;
+      background: linear-gradient(90deg, #fbbf24, #38bdf8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .stat-label {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 0.3rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="liquid-bg"><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
+  <header>
+    <nav>
+      <a href="index.html" class="logo">Mihir <span>Nuckchady</span></a>
+      <button class="menu-toggle" aria-label="Toggle Menu">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="deals.html">Deals & Offers</a></li>
+        <li><a href="contact.html">Contact Me</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Back Link -->
+    <div style="margin-bottom: 1.5rem;">
+      <a href="projects.html" class="section-link">&larr; Back to Projects</a>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="itafuta-hero">
+      <span class="badge badge-amber">Flagship Project &middot; Search & AI</span>
+      <h1>iTafuta &mdash; <span style="background: linear-gradient(90deg, #fbbf24, #f97316, #38bdf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Africa's First Search Engine</span></h1>
+      <p class="subtitle" style="margin: 0 auto;">Purpose-built for Africa's languages, local businesses, news, and digital ecosystems—delivering fast, relevant, and context-aware discovery across the continent.</p>
+
+      <!-- Visual Search Bar Mockup -->
+      <div class="itafuta-search-mock">
+        <input type="text" placeholder="Search businesses, news, Swahili, English, French..." aria-label="iTafuta search preview" />
+        <a href="#architecture" class="btn btn-primary" style="border-radius: 999px; padding: 0.7rem 1.5rem;">Explore</a>
+      </div>
+    </section>
+
+    <!-- IMPACT STATS -->
+    <section class="stat-grid">
+      <div class="stat-card">
+        <div class="stat-num">54</div>
+        <div class="stat-label">Countries Targeted</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">Multi-Lang</div>
+        <div class="stat-label">Local Language Indexing</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">&lt;150ms</div>
+        <div class="stat-label">Target Query Latency</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">Mobile-First</div>
+        <div class="stat-label">Low-Bandwidth Optimized</div>
+      </div>
+    </section>
+
+    <!-- VISION & PROBLEM -->
+    <section class="section section-band">
+      <div class="section-header">
+        <div>
+          <h2>Why iTafuta?</h2>
+          <p>Closing the discovery gap for Africa's fast-growing digital economy.</p>
+        </div>
+      </div>
+      <div class="grid">
+        <div class="card card-amber">
+          <h3>Local Relevance First</h3>
+          <p>Global search engines often bury local SMEs, regional news, and African creators under international results. iTafuta ranks local context at the top.</p>
+        </div>
+        <div class="card card-emerald">
+          <h3>Built for Real Connectivity</h3>
+          <p>Lightweight payloads, aggressive edge caching, and mobile-first UI ensure instant results even on slower 3G/4G networks.</p>
+        </div>
+        <div class="card card-cyan">
+          <h3>Multilingual Intelligence</h3>
+          <p>Designed to understand and bridge queries across English, Swahili, French, and regional African dialects.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARCHITECTURE PILLARS -->
+    <section class="section" id="architecture">
+      <div class="section-header">
+        <div>
+          <h2>System Architecture</h2>
+          <p>Engineered for high availability, fast crawling, and scalable indexing.</p>
+        </div>
+      </div>
+      <div class="grid">
+        <div class="card card-violet">
+          <span class="badge badge-violet">Layer 01</span>
+          <h3>Distributed Web Crawler</h3>
+          <p>Automated, polite crawlers focused on African domains (.ke, .za, .ng, .mu, .gh, and regional directories) with fresh content detection.</p>
+          <div class="tag-row"><span class="tag">Python</span><span class="tag">Queues</span><span class="tag">Async I/O</span></div>
+        </div>
+        <div class="card card-cyan">
+          <span class="badge badge-cyan">Layer 02</span>
+          <h3>Search Index & Ranking Engine</h3>
+          <p>Hybrid lexical and semantic ranking combining geo-relevance, local authority signals, and fast inverted indexing.</p>
+          <div class="tag-row"><span class="tag">PostgreSQL</span><span class="tag">Vector Search</span><span class="tag">TypeScript</span></div>
+        </div>
+        <div class="card card-emerald">
+          <span class="badge badge-emerald">Layer 03</span>
+          <h3>Edge API & Lightweight Frontend</h3>
+          <p>Ultra-fast edge delivery ensuring sub-second page loads on entry-level smartphones and desktop browsers alike.</p>
+          <div class="tag-row"><span class="tag">Edge CDN</span><span class="tag">REST API</span><span class="tag">Liquid CSS</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section card card-amber" style="text-align: center; padding: 3.5rem 1.5rem; background: linear-gradient(135deg, rgba(245, 158, 11, 0.14), rgba(14, 165, 233, 0.12));">
+      <h2>Interested in partnering or investing in iTafuta?</h2>
+      <p style="max-width: 580px; margin: 0.6rem auto 1.8rem;">Reach out to discuss technical collaboration, regional partnerships, or early access.</p>
+      <div class="btn-group" style="justify-content: center;">
+        <a href="contact.html" class="btn btn-primary">Contact Mihir</a>
+        <a href="projects.html" class="btn btn-outline">View Other Projects</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 Mihir Nuckchady — Enterprise Solution Architect.</footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

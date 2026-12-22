@@ -23,24 +23,48 @@
   </header>
 
   <main>
-    <section class="reveal">
-      <span class="badge">Portfolio</span>
+    <section>
+      <span class="badge badge-cyan">Portfolio</span>
       <h1>Selected Enterprise Projects</h1>
-      <p class="subtitle">A snapshot of architectural transformations, cloud migrations, and high-throughput platforms.</p>
+      <p class="subtitle">A snapshot of flagship builds, architectural transformations, and high-throughput platforms.</p>
     </section>
 
-    <section class="grid reveal">
-      <div class="card">
-        <h3>Global Payments Gateway Modernization</h3>
-        <p>Transitioned a monolithic transaction core to event-driven microservices, improving throughput by 4x with 99.99% availability.</p>
+    <section class="grid">
+      <!-- Featured iTafuta Project Card -->
+      <a href="itafuta.html" class="card card-media card-amber" style="text-decoration: none; color: inherit;">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80" alt="iTafuta search engine" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <span class="badge badge-amber" style="align-self: flex-start; margin-bottom: 0.7rem;">Flagship</span>
+          <h3>iTafuta &mdash; Africa's First Search Engine</h3>
+          <p>Purpose-built search engine engineered for Africa's languages, local businesses, and low-bandwidth mobile connectivity.</p>
+          <div class="tag-row"><span class="tag">Search Engine</span><span class="tag">Python</span><span class="tag">View Page &rarr;</span></div>
+        </div>
+      </a>
+
+      <div class="card card-media card-emerald">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80" alt="E-commerce storefront" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <span class="badge badge-emerald" style="align-self: flex-start; margin-bottom: 0.7rem;">E-Commerce</span>
+          <h3>Custom Shopify Storefront & Automation</h3>
+          <p>Engineered custom Liquid sections, sticky cart flows, product carousels, and an automated Python catalog importer.</p>
+          <div class="tag-row"><span class="tag">Shopify Liquid</span><span class="tag">Python</span></div>
+        </div>
       </div>
-      <div class="card">
-        <h3>Multi-Region Cloud Landing Zone</h3>
-        <p>Designed automated Terraform blueprints with centralized IAM, compliance guardrails, and FinOps cost tracking.</p>
-      </div>
-      <div class="card">
-        <h3>Real-Time Supply Chain Hub</h3>
-        <p>Unified ERP, warehouse IoT, and partner APIs into a single streaming architecture for sub-second inventory visibility.</p>
+
+      <div class="card card-media card-cyan">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=800&q=80" alt="Trading analytics dashboard" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <span class="badge badge-cyan" style="align-self: flex-start; margin-bottom: 0.7rem;">FinTech</span>
+          <h3>Real-Time Trading Web Application</h3>
+          <p>Full-stack TypeScript platform backed by cloud PostgreSQL and Drizzle ORM with SSL-hardened connections.</p>
+          <div class="tag-row"><span class="tag">TypeScript</span><span class="tag">PostgreSQL</span></div>
+        </div>
       </div>
     </section>
   </main>
