@@ -525,3 +525,22 @@ footer {
     min-height: 480px;
   }
 }
+/* === DARK BLUE GRADIENT BACKGROUND OVERRIDE === */
+html, body {
+  background: linear-gradient(135deg, #020817 0%, #071936 45%, #0c2d5e 100%);
+  background-attachment: fixed;
+}
+
+header {
+  background: rgba(2, 8, 23, 0.72);
+}
+
+.blob-1 {
+  background: #2563eb;
+  opacity: 0.28;
+}
+
+.blob-2 {
+  background: #0ea5e9;
+  opacity: 0.22;
+}
