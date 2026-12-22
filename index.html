@@ -23,42 +23,209 @@
   </header>
 
   <main>
-    <!-- Hero Section -->
-    <section class="reveal">
-      <span class="badge">Enterprise Solution Architect</span>
-      <h1>Architecting Scalable, High-Velocity Enterprise Systems.</h1>
-      <p class="subtitle">I help organizations modernize legacy platforms, design resilient cloud architectures, and turn complex business requirements into fast, reliable digital products.</p>
-      <div class="btn-group">
-        <a href="projects.html" class="btn btn-primary">Explore Projects</a>
-        <a href="contact.html" class="btn btn-outline">Book a Consultation</a>
+    <!-- 1. HERO SLIDER BANNER -->
+    <section class="hero-slider" id="heroSlider">
+      <div class="slide active">
+        <span class="badge">Enterprise Solution Architect</span>
+        <h1>Architecting Scalable, High-Velocity Systems.</h1>
+        <p class="subtitle">I help organizations modernize legacy platforms, design resilient cloud architectures, and turn complex business goals into fast, reliable products.</p>
+        <div class="btn-group">
+          <a href="projects.html" class="btn btn-primary">Explore Projects</a>
+          <a href="contact.html" class="btn btn-outline">Book a Consultation</a>
+        </div>
+      </div>
+
+      <div class="slide">
+        <span class="badge">Cloud & Full-Stack Delivery</span>
+        <h1>From Idea to Production-Grade Architecture.</h1>
+        <p class="subtitle">Building event-driven backends, high-converting e-commerce storefronts, and automated workflows engineered for speed and uptime.</p>
+        <div class="btn-group">
+          <a href="deals.html" class="btn btn-primary">View Deals & Offers</a>
+          <a href="about.html" class="btn btn-outline">About My Process</a>
+        </div>
+      </div>
+
+      <div class="slide">
+        <span class="badge">Technical Advisory</span>
+        <h1>Clear Blueprints. Zero Bottlenecks.</h1>
+        <p class="subtitle">Practical architecture reviews, FinOps optimization, and hands-on engineering leadership tailored to fast-growing teams.</p>
+        <div class="btn-group">
+          <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+          <a href="#podcast" class="btn btn-outline">Listen to Podcast</a>
+        </div>
+      </div>
+
+      <div class="slide-controls">
+        <div class="slider-dots">
+          <button class="dot active" data-slide="0" aria-label="Slide 1"></button>
+          <button class="dot" data-slide="1" aria-label="Slide 2"></button>
+          <button class="dot" data-slide="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="slider-arrows">
+          <button class="arrow-btn" id="prevSlide" aria-label="Previous slide">&#8592;</button>
+          <button class="arrow-btn" id="nextSlide" aria-label="Next slide">&#8594;</button>
+        </div>
       </div>
     </section>
 
-    <!-- Core Pillars Section -->
-    <section class="section reveal">
-      <h2>Core Architecture Pillars</h2>
+    <!-- 2. LATEST BLOG POSTS -->
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>Latest Blog Posts</h2>
+          <p>Thoughts on enterprise architecture, cloud performance, and modern engineering.</p>
+        </div>
+        <a href="#" class="section-link">View all articles &rarr;</a>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <span class="meta">Dec 2026 &middot; 6 min read</span>
+          <h3>Designing Zero-Downtime Database Migrations</h3>
+          <p>Practical patterns for evolving PostgreSQL schemas in high-throughput production systems without locking tables.</p>
+          <div class="tag-row"><span class="tag">PostgreSQL</span><span class="tag">Architecture</span></div>
+        </article>
+        <article class="card">
+          <span class="meta">Nov 2026 &middot; 5 min read</span>
+          <h3>Event-Driven Microservices vs. Modular Monoliths</h3>
+          <p>How to choose the right boundary before paying the operational tax of distributed systems.</p>
+          <div class="tag-row"><span class="tag">System Design</span><span class="tag">Cloud</span></div>
+        </article>
+        <article class="card">
+          <span class="meta">Oct 2026 &middot; 4 min read</span>
+          <h3>Automating E-Commerce Data Pipelines</h3>
+          <p>Using Python scrapers and structured imports to migrate hundreds of SKUs accurately in minutes.</p>
+          <div class="tag-row"><span class="tag">Python</span><span class="tag">Automation</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. RECENT PROJECTS -->
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>Recent Projects</h2>
+          <p>Selected platforms, storefronts, and enterprise builds.</p>
+        </div>
+        <a href="projects.html" class="section-link">All projects &rarr;</a>
+      </div>
       <div class="grid">
         <div class="card">
-          <h3>Cloud & Hybrid Strategy</h3>
-          <p>Multi-cloud blueprints, zero-trust security, and cost-optimized infrastructure built for global uptime.</p>
+          <span class="meta">E-Commerce Architecture</span>
+          <h3>Custom Shopify Storefront & Automation</h3>
+          <p>Engineered custom Liquid sections, sticky cart flows, product carousels, and an automated Python catalog importer.</p>
+          <div class="tag-row"><span class="tag">Shopify Liquid</span><span class="tag">Python</span><span class="tag">CLI</span></div>
         </div>
         <div class="card">
-          <h3>Systems Integration</h3>
-          <p>API-first ecosystems, event-driven microservices, and seamless ERP/CRM interoperability.</p>
+          <span class="meta">FinTech Platform</span>
+          <h3>Real-Time Trading Web Application</h3>
+          <p>Full-stack TypeScript platform backed by cloud PostgreSQL and Drizzle ORM with SSL-hardened connections.</p>
+          <div class="tag-row"><span class="tag">TypeScript</span><span class="tag">PostgreSQL</span><span class="tag">Drizzle</span></div>
         </div>
         <div class="card">
-          <h3>Performance Engineering</h3>
-          <p>Sub-second latency tuning, automated CI/CD pipelines, and observability at enterprise scale.</p>
+          <span class="meta">Workflow Automation</span>
+          <h3>In-Store Customer Survey System</h3>
+          <p>Integrated AppSheet mobile app with Google Sheets and Apps Script to automate post-purchase feedback capture.</p>
+          <div class="tag-row"><span class="tag">AppSheet</span><span class="tag">Apps Script</span></div>
         </div>
       </div>
     </section>
 
-    <!-- CTA Section -->
-    <section class="section card reveal" style="text-align: center; padding: 3rem 1.5rem;">
-      <h2>Ready to scale your architecture?</h2>
-      <p style="max-width: 550px; margin: 0 auto 1.5rem;">Check out current advisory packages or reach out directly to discuss your roadmap.</p>
+    <!-- 4. CODING & ARCHITECTURE SKILLS -->
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>Coding & Technical Skills</h2>
+          <p>Languages, frameworks, and infrastructure tools I use daily.</p>
+        </div>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <h3 style="margin-bottom: 1.2rem;">Core Engineering</h3>
+          <div class="skill-item">
+            <div class="skill-label"><span>TypeScript / JavaScript</span><span>95%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 95%;"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>Python & Automation</span><span>90%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 90%;"></div></div>
+          </div>
+          <div class="skill-item" style="margin-bottom: 0;">
+            <div class="skill-label"><span>SQL / PostgreSQL</span><span>92%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 92%;"></div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="margin-bottom: 1.2rem;">Platforms & Cloud</h3>
+          <div class="skill-item">
+            <div class="skill-label"><span>Solution Architecture</span><span>96%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 96%;"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>Shopify Liquid & APIs</span><span>90%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 90%;"></div></div>
+          </div>
+          <div class="skill-item" style="margin-bottom: 0;">
+            <div class="skill-label"><span>CI/CD, Git & Vercel</span><span>88%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 88%;"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. LATEST PODCAST -->
+    <section class="section" id="podcast">
+      <div class="section-header">
+        <div>
+          <h2>Latest Podcast</h2>
+          <p>Conversations on enterprise tech, scaling teams, and pragmatic engineering.</p>
+        </div>
+      </div>
+      <div class="podcast-layout">
+        <div class="card podcast-player">
+          <div>
+            <span class="badge">Featured Episode &middot; EP 12</span>
+            <h3>Why Most Cloud Migrations Go Over Budget</h3>
+            <p style="margin-top: 0.6rem;">Breaking down FinOps guardrails, lift-and-shift traps, and how to architect for predictable scaling from day one.</p>
+          </div>
+          <div style="margin-top: 1.8rem;">
+            <a href="#" class="btn btn-primary">&#9654; Play Episode (38 min)</a>
+          </div>
+        </div>
+        <div class="card">
+          <h3 style="margin-bottom: 0.6rem;">More Episodes</h3>
+          <div class="episode-row">
+            <div>
+              <strong>EP 11: API-First Enterprise Design</strong>
+              <div style="font-size: 0.82rem; color: var(--muted);">32 min</div>
+            </div>
+            <a href="#" class="section-link">Listen &rarr;</a>
+          </div>
+          <div class="episode-row">
+            <div>
+              <strong>EP 10: Shipping Fast Without Tech Debt</strong>
+              <div style="font-size: 0.82rem; color: var(--muted);">29 min</div>
+            </div>
+            <a href="#" class="section-link">Listen &rarr;</a>
+          </div>
+          <div class="episode-row">
+            <div>
+              <strong>EP 09: Pragmatic AI in Workflows</strong>
+              <div style="font-size: 0.82rem; color: var(--muted);">41 min</div>
+            </div>
+            <a href="#" class="section-link">Listen &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CLOSING CTA -->
+    <section class="section card" style="text-align: center; padding: 3.5rem 1.5rem;">
+      <h2>Ready to build or modernize your platform?</h2>
+      <p style="max-width: 560px; margin: 0.6rem auto 1.8rem;">Explore advisory packages or send a direct message to kick off a conversation.</p>
       <div class="btn-group" style="justify-content: center;">
         <a href="deals.html" class="btn btn-primary">View Deals & Offers</a>
+        <a href="contact.html" class="btn btn-outline">Contact Me</a>
       </div>
     </section>
   </main>
