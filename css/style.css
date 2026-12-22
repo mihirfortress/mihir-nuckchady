@@ -544,3 +544,115 @@ header {
   background: #0ea5e9;
   opacity: 0.22;
 }
+/* === COLOR ACCENTS & MEDIA ENHANCEMENTS === */
+:root {
+  --accent: #38bdf8;       /* Sky Cyan */
+  --accent-2: #818cf8;     /* Indigo */
+  --accent-emerald: #10b981;
+  --accent-amber: #f59e0b;
+  --accent-violet: #a855f7;
+  --accent-rose: #f43f5e;
+}
+
+/* Color-coded badges */
+.badge-cyan { background: rgba(56, 189, 248, 0.14); border-color: rgba(56, 189, 248, 0.4); color: #7dd3fc; }
+.badge-emerald { background: rgba(16, 185, 129, 0.14); border-color: rgba(16, 185, 129, 0.4); color: #6ee7b7; }
+.badge-amber { background: rgba(245, 158, 11, 0.14); border-color: rgba(245, 158, 11, 0.4); color: #fcd34d; }
+.badge-violet { background: rgba(168, 85, 247, 0.14); border-color: rgba(168, 85, 247, 0.4); color: #d8b4fe; }
+.badge-rose { background: rgba(244, 63, 94, 0.14); border-color: rgba(244, 63, 94, 0.4); color: #fda4af; }
+
+/* Color-coded hover borders */
+.card-cyan:hover { border-color: rgba(56, 189, 248, 0.55); box-shadow: 0 12px 32px rgba(56, 189, 248, 0.15); }
+.card-emerald:hover { border-color: rgba(16, 185, 129, 0.55); box-shadow: 0 12px 32px rgba(16, 185, 129, 0.15); }
+.card-amber:hover { border-color: rgba(245, 158, 11, 0.55); box-shadow: 0 12px 32px rgba(245, 158, 11, 0.15); }
+.card-violet:hover { border-color: rgba(168, 85, 247, 0.55); box-shadow: 0 12px 32px rgba(168, 85, 247, 0.15); }
+
+/* Hero Slider with Background Image */
+.hero-slider .slide {
+  background-size: cover;
+  background-position: center;
+}
+
+.slide-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(2, 8, 23, 0.92) 0%, rgba(7, 25, 54, 0.78) 55%, rgba(12, 45, 94, 0.45) 100%);
+  z-index: 0;
+}
+
+.slide-content {
+  position: relative;
+  z-index: 2;
+  max-width: 680px;
+}
+
+/* Media Card Images */
+.card-media {
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-img-wrap {
+  width: 100%;
+  height: 185px;
+  overflow: hidden;
+  position: relative;
+}
+
+.card-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s var(--ease-liquid);
+}
+
+.card-media:hover .card-img-wrap img {
+  transform: scale(1.07);
+}
+
+.card-body {
+  padding: 1.5rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-body .tag-row {
+  margin-top: auto;
+  padding-top: 1rem;
+}
+
+/* Subtle section divider band for rhythm */
+.section-band {
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 24px;
+  padding: clamp(2rem, 4vw, 3rem);
+}
+
+/* Colored Skill Bars */
+.fill-cyan { background: linear-gradient(90deg, #0ea5e9, #38bdf8); }
+.fill-emerald { background: linear-gradient(90deg, #059669, #34d399); }
+.fill-violet { background: linear-gradient(90deg, #7c3aed, #c084fc); }
+.fill-amber { background: linear-gradient(90deg, #d97706, #fbbf24); }
+.fill-rose { background: linear-gradient(90deg, #e11d48, #fb7185); }
+.fill-indigo { background: linear-gradient(90deg, #4f46e5, #818cf8); }
+
+/* Podcast Cover Image */
+.podcast-cover {
+  width: 100%;
+  height: 190px;
+  border-radius: 14px;
+  object-fit: cover;
+  margin-bottom: 1.2rem;
+  border: 1px solid var(--border);
+}
+
+/* Gradient Headline Accent */
+.text-gradient {
+  background: linear-gradient(90deg, #38bdf8, #818cf8, #c084fc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
